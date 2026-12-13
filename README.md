@@ -40,7 +40,6 @@ Click below to view the application screenshots:
 | CustomTkinter | Modern desktop GUI |
 | Requests | API communication |
 | Pillow (PIL) | PNG image processing |
-| Python-dotenv | Environment variable management |
 | ThreadPoolExecutor | Background API requests |
 | OpenWeatherMap API | Live weather data |
 
